@@ -1,0 +1,6 @@
+{
+  "uid": "demo-network",
+  "title": "Example Network Health",
+  "datasource_uid": "demo-prometheus",
+  "refresh": "30s"
+}

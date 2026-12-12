@@ -1,0 +1,18 @@
+# UnlimitedBD Grafana Dashboards
+
+> Generate a portable classic Grafana dashboard JSON definition for the UnlimitedBD network exporter with fixed Prometheus expressions and operator-selected datasource UID.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Dashboard UID, title, Prometheus datasource UID and refresh interval from a fixed set.
+
+Outputs: Grafana classic dashboard JSON with source availability, traffic, packet, error and drop panels.
+
+Limits: Generates JSON only; no Grafana login, API deployment, query execution or dashboard import verification. Target datasource must scrape the accompanying exporter. Aggregate counters include virtual interfaces; resets and interface changes affect rates.
